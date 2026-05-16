@@ -1,0 +1,52 @@
+# Data — never commit MIMIC-IV or patient data
+*.csv
+*.parquet
+*.feather
+data/raw/
+data/processed/
+*.npz
+*.npy
+*.pkl
+
+# EXCEPT results tables (derived statistics only, no patient data)
+!results/tables/*.csv
+
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# conda-lock (keep the yml, ignore platform-specific lock artifacts)
+# conda-lock.yml is committed intentionally
+
+# Logs
+*.log
+logs/
+
+# Large model artifacts — too big for git, use releases
+# icu_mortality_models.pkl  ← excluded (>100MB typically)
+models/*.pkl
+models/*.pt
+models/*.bin

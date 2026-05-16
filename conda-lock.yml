@@ -1,0 +1,36 @@
+# conda-lock.yml
+#
+# This file pins EXACT package versions for cross-platform reproducibility.
+# Generated with:
+#   pip install conda-lock
+#   conda-lock lock --mamba -f environment.yml -p linux-64 -p win-64 -p osx-64
+#
+# To reproduce the exact environment:
+#   conda-lock install --name icu-tsk conda-lock.yml
+#
+# To regenerate this file after updating environment.yml:
+#   conda-lock lock --mamba -f environment.yml
+#
+# NOTE: Run the generation command on your machine after setting up the repo.
+# The actual lock file is machine-generated and will be committed after
+# first run. This stub documents the process.
+
+# ── Generation instructions ────────────────────────────────────────────────
+# 1. Install conda-lock:
+#    pip install conda-lock
+#
+# 2. Generate the lock file (run once, commit the output):
+#    conda-lock lock --mamba \
+#      -f environment.yml \
+#      -p linux-64 \
+#      -p win-64 \
+#      -p osx-arm64
+#
+# 3. Install from lock file:
+#    conda-lock install --name icu-tsk conda-lock.yml
+#
+# ── Why conda-lock? ────────────────────────────────────────────────────────
+# environment.yml pins direct dependencies but allows transitive dependency
+# variation across platforms and time. conda-lock.yml pins ALL packages
+# including transitive dependencies, guaranteeing bit-for-bit identical
+# environments across machines and time — essential for paper reproducibility.
